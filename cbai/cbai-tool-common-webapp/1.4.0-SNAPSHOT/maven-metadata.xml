@@ -3,21 +3,21 @@
   <groupId>cbai</groupId>
   <artifactId>cbai-tool-common-webapp</artifactId>
   <versioning>
-    <lastUpdated>20260602073232</lastUpdated>
+    <lastUpdated>20261206073939</lastUpdated>
     <snapshot>
-      <timestamp>20260602.073232</timestamp>
-      <buildNumber>1</buildNumber>
+      <timestamp>20261206.073939</timestamp>
+      <buildNumber>2</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>jar</extension>
-        <value>1.4.0-20260602.073232-1</value>
-        <updated>20260602073232</updated>
+        <value>1.4.0-20261206.073939-2</value>
+        <updated>20261206073939</updated>
       </snapshotVersion>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.4.0-20260602.073232-1</value>
-        <updated>20260602073232</updated>
+        <value>1.4.0-20261206.073939-2</value>
+        <updated>20261206073939</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
