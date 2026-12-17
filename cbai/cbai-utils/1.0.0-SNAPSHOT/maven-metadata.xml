@@ -3,16 +3,16 @@
   <groupId>cbai</groupId>
   <artifactId>cbai-utils</artifactId>
   <versioning>
-    <lastUpdated>20261005041421</lastUpdated>
+    <lastUpdated>20261217143208</lastUpdated>
     <snapshot>
-      <timestamp>20261005.041421</timestamp>
-      <buildNumber>5</buildNumber>
+      <timestamp>20261217.143208</timestamp>
+      <buildNumber>1</buildNumber>
     </snapshot>
     <snapshotVersions>
       <snapshotVersion>
         <extension>pom</extension>
-        <value>1.0.0-20261005.041421-5</value>
-        <updated>20261005041421</updated>
+        <value>1.0.0-20261217.143208-1</value>
+        <updated>20261217143208</updated>
       </snapshotVersion>
     </snapshotVersions>
   </versioning>
